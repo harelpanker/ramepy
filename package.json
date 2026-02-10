@@ -1,0 +1,26 @@
+{
+  "name": "remepy",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/harelpanker/ramepy.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/harelpanker/ramepy/issues"
+  },
+  "homepage": "https://github.com/harelpanker/ramepy#readme",
+  "devDependencies": {
+    "prettier": "^3.8.1"
+  }
+}
